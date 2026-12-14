@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>조배훈 (Baehun Jo) | Semiconductor · Photonics · Advanced Packaging Portfolio</title>
+  <meta name="description" content="한양대학교 나노광전자학과 석사과정 조배훈 — 실리콘 포토닉스, 반도체·디스플레이 공정 및 계측, 첨단 패키징, Python/JMP 수율 분석 포트폴리오" />
+  <meta property="og:title" content="조배훈 (Baehun Jo) — Semiconductor & Photonics Engineer Portfolio" />
+  <meta property="og:description" content="광반도체 소자의 설계 · 공정 · 측정을 데이터로 연결하는 엔지니어 포트폴리오 (QD-LED TRM · GaN micro-LED FAB · Python Wafer Yield · Silicon Photonics)" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header print-hide">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge">BJ</span>
+        <span class="brand-text">
+          <strong>Baehun Jo</strong>
+          <small>Semicon · Photonics</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#overview" data-i18n="navOverview">개요</a>
+        <a href="#projects" data-i18n="navProjects">프로젝트</a>
+        <a href="#skills" data-i18n="navSkills">공정·역량</a>
+        <a href="#credentials" data-i18n="navCredentials">학력·이력</a>
+        <a href="#contact" data-i18n="navContact">연락처</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="lang-toggle" class="icon-btn" title="한국어 / English 전환">EN</button>
+        <button type="button" id="theme-toggle" class="icon-btn" title="다크 / 라이트 전환">🌙</button>
+        <button type="button" id="print-btn" class="btn-primary btn-sm-nav" data-i18n="btnPrint">🖨 PDF 저장</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-root"></main>
+
+  <div class="modal-backdrop print-hide" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div>
+          <span class="modal-tag" id="modal-tag"></span>
+          <h2 id="modal-title"></h2>
+          <p class="muted small" id="modal-period"></p>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="닫기">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast print-hide" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
