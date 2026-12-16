@@ -5,7 +5,7 @@ let theme = localStorage.getItem("bj_portfolio_theme") || "light";
 let activeFilter = "all";
 
 /* =========================================================
-   Cleanroom-Grade Technical SVG Schematics (5 Flagship Projects)
+   Cleanroom-Grade Technical SVG Schematics (6 Flagship Projects)
    ========================================================= */
 function renderProjectSvg(svgId) {
   if (svgId === "qdled") {
@@ -138,29 +138,61 @@ function renderProjectSvg(svgId) {
       </svg>`;
   }
 
-  // Silicon Photonics 2.5D EVC + Photo-BCB
+  if (svgId === "siphta") {
+    return `
+      <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IMEC-linked Silicon Photonics XML automation TA">
+        <rect x="6" y="6" width="368" height="188" rx="12" fill="var(--surface)" stroke="var(--border)" stroke-width="1.2"/>
+        <text x="20" y="28" fill="var(--muted)" font-size="10" font-weight="700" font-family="JetBrains Mono, monospace">IMEC-LINKED IC-PBL TA · SIPH XML PIPELINE</text>
+        <!-- Stage 1: Raw XML -->
+        <rect x="20" y="54" width="76" height="58" rx="8" fill="var(--surface-alt)" stroke="#2563eb" stroke-width="1.4"/>
+        <text x="32" y="76" fill="var(--primary)" font-size="10" font-weight="800">Wafer XML</text>
+        <text x="28" y="92" fill="var(--muted)" font-size="8.5">MZM · Ge-PD</text>
+        <text x="31" y="104" fill="var(--muted)" font-size="8">C/O-Band</text>
+        <line x1="96" y1="83" x2="116" y2="83" stroke="var(--primary)" stroke-width="2"/>
+        <polygon points="113,78 121,83 113,88" fill="var(--primary)"/>
+        <!-- Stage 2: Modular Parser + Fitting -->
+        <rect x="122" y="46" width="114" height="74" rx="8" fill="rgba(109,40,217,0.09)" stroke="#6d28d9" stroke-width="1.4"/>
+        <text x="134" y="66" fill="var(--purple)" font-size="9.5" font-weight="800">Modular Python</text>
+        <text x="132" y="82" fill="var(--text)" font-size="8.5">• Parser / Ref-Flat</text>
+        <text x="132" y="96" fill="var(--text)" font-size="8.5">• ER · IL · FSR · VπL</text>
+        <text x="132" y="110" fill="var(--text)" font-size="8.5">• Ge-PD (R · n Fit)</text>
+        <line x1="236" y1="83" x2="256" y2="83" stroke="#0d9488" stroke-width="2"/>
+        <polygon points="253,78 261,83 253,88" fill="#0d9488"/>
+        <!-- Stage 3: Client Demo -->
+        <rect x="262" y="54" width="98" height="58" rx="8" fill="rgba(13,148,136,0.10)" stroke="#0d9488" stroke-width="1.4"/>
+        <text x="274" y="75" fill="var(--teal)" font-size="9.5" font-weight="800">Client Demo</text>
+        <text x="271" y="90" fill="var(--muted)" font-size="8.5">Wafer Heatmap</text>
+        <text x="271" y="103" fill="var(--muted)" font-size="8.5">Jupyter + GitHub</text>
+        <!-- Bottom TA Scope Banner -->
+        <rect x="20" y="136" width="340" height="40" rx="8" fill="var(--surface-alt)" stroke="var(--border)"/>
+        <text x="32" y="154" fill="var(--text)" font-size="9.5" font-weight="700">Graduate TA · 3 Teams (11 Students) · 42 Weekly Logs</text>
+        <text x="32" y="168" fill="var(--muted)" font-size="8.5">Git/GitHub Debugging · Modularity Review · English README &amp; Live Notebook Eval</text>
+      </svg>`;
+  }
+
+  // Silicon Photonics SiN on Glass PDK + 2.5D EVC + Photo-BCB
   return `
-    <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Silicon Photonics 2.5D EVC optical packaging">
+    <svg viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SiN Photonics on Glass PDK and 2.5D EVC optical packaging">
       <rect x="6" y="6" width="368" height="188" rx="12" fill="var(--surface)" stroke="var(--border)" stroke-width="1.2"/>
-      <text x="20" y="28" fill="var(--muted)" font-size="10.5" font-weight="700" font-family="JetBrains Mono, monospace">SILICON PHOTONICS · 2.5D EVC &amp; PHOTO-BCB</text>
+      <text x="20" y="28" fill="var(--muted)" font-size="10" font-weight="700" font-family="JetBrains Mono, monospace">SiN ON GLASS PDK · 2.5D EVC · gdsfactory / OASIS</text>
       <!-- Substrate & BOX -->
       <rect x="24" y="152" width="332" height="22" rx="3" fill="#334155"/>
-      <text x="148" y="167" fill="#e2e8f0" font-size="9.5" font-weight="700">Si Substrate / Interposer</text>
+      <text x="112" y="167" fill="#e2e8f0" font-size="9.5" font-weight="700">Glass Optical Interposer / MPW Substrate</text>
       <!-- Low-Dk BCB Cladding -->
       <rect x="24" y="84" width="332" height="68" rx="4" fill="#6d28d9" fill-opacity="0.14" stroke="#6d28d9" stroke-dasharray="4 3"/>
-      <text x="34" y="99" fill="var(--purple)" font-size="9" font-weight="700">Photo-BCB Cladding (Dk 2.65 · Process B)</text>
+      <text x="34" y="99" fill="var(--purple)" font-size="9" font-weight="700">Photo-BCB Cladding (Dk 2.65) · kfactory fill_tiled</text>
       <!-- Tapered SiN Waveguide + 2.5D Evanescent Coupling -->
       <polygon points="34,132 184,126 184,138 34,142" fill="#0d9488"/>
       <polygon points="168,110 344,104 344,120 168,118" fill="#2563eb"/>
       <!-- Glowing optical mode coupling arrows -->
       <line x1="176" y1="126" x2="176" y2="119" stroke="#f59e0b" stroke-width="2.5"/>
       <ellipse cx="176" cy="123" rx="22" ry="9" fill="#f59e0b" fill-opacity="0.28" stroke="#f59e0b" stroke-width="1.2"/>
-      <text x="36" y="124" fill="var(--teal)" font-size="9" font-weight="700">Compact Taper</text>
+      <text x="36" y="124" fill="var(--teal)" font-size="9" font-weight="700">GC · EC · WG · MMI</text>
       <text x="202" y="139" fill="var(--primary)" font-size="9" font-weight="700">2.5D EVC Coupler (Δx, Δy Robust)</text>
       <!-- Alignment tolerance pill -->
-      <rect x="226" y="42" width="132" height="32" rx="7" fill="var(--primary-soft)"/>
-      <text x="236" y="56" fill="var(--primary)" font-size="9" font-weight="700">Lumerical FDTD · MODE</text>
-      <text x="236" y="68" fill="var(--muted)" font-size="8.5">CPO Optical Interconnect</text>
+      <rect x="204" y="42" width="154" height="32" rx="7" fill="var(--primary-soft)"/>
+      <text x="214" y="56" fill="var(--primary)" font-size="9" font-weight="700">gdsfactory · KLayout (.oas)</text>
+      <text x="214" y="68" fill="var(--muted)" font-size="8.5">28 Merged PRs · KANC MPW</text>
     </svg>`;
 }
 
