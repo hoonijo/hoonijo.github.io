@@ -130,7 +130,7 @@ export const PROJECTS = [
       tag: "기업연계 캡스톤 · 팀장",
       badge: "🏆 캡스톤 장려상",
       title: "QD-LED 열반사 현미경(TRM) 기반 마이크로 열분포 분석",
-      period: "2025.03 – 2025.06 · 2인 팀장 · 협력기업: 페블스퀘어",
+      period: "2024.08 – 2025.08 (전자소자 팀 TRM 연구 · '25.03–06 캡스톤 팀장 · 협력기업: 페블스퀘어)",
       summary:
         "Al/ITO/PEDOT:PSS/TFB/QDs/ZnMgO/Ag 적층 QD-LED(100 μm 픽셀)를 직접 제작하고, 비접촉 열반사 현미경(TRM) 측정 시 발생하는 자체 발광(630 nm) 간섭 왜곡을 600 nm+ 광학 필터와 470 nm 최적 파장 도출로 해결했습니다.",
       impacts: ["왜곡 170.83°C → 실측 34.08°C", "최적 파장 470 nm 도출", "100 μm 픽셀 열분포 시각화"],
@@ -151,7 +151,7 @@ export const PROJECTS = [
       tag: "Industry Capstone · Team Lead",
       badge: "🏆 Capstone Award",
       title: "Micro-Scale Thermal Mapping of QD-LEDs via Thermoreflectance Microscopy (TRM)",
-      period: "2025.03 – 2025.06 · Team Lead (2 members) · Partner: Pebble Square",
+      period: "Aug 2024 – Aug 2025 (Electronic Devices Team TRM · Spring 2025 Capstone Lead · Pebble Square)",
       summary:
         "Fabricated multilayer QD-LEDs (100 μm pixels) and eliminated severe self-emission (630 nm) optical interference during non-contact TRM measurement by optimizing a >600 nm cutoff filter and 470 nm illumination wavelength.",
       impacts: ["Artifact 170.83°C → 34.08°C", "Optimal 470 nm Sensitivity", "100 μm Thermal Map"],
@@ -317,12 +317,12 @@ export const PROJECTS = [
     categories: ["optics", "process"],
     svgId: "photonics",
     ko: {
-      tag: "석사 연구 · 진행 중",
-      badge: "Silicon Photonics · 2.5D",
-      title: "실리콘 포토닉스 · 2.5D EVC 광학 패키징 & Photo-BCB 공정 연구",
-      period: "2026.03 – 현재 · 한양대학교 나노광전자학과 석사과정",
+      tag: "CPO · 광 인터포저 · 진행 중",
+      badge: "Silicon Photonics · CPO",
+      title: "실리콘 포토닉스 · CPO 광 인터포저(2.5D EVC) & Photo-BCB 패키징 연구",
+      period: "2025.09 – 현재 · 실리콘 포토닉스 연구실 (2024.08 합류 · 학부→석사 연속 연구)",
       summary:
-        "차세대 고속 광인터커넥트(CPO)용 실리콘 포토닉스 집적광학 소자(SiN Waveguide)와 수직·수평 정렬 오차에 강인한 2.5D EVC 테이퍼 구조 설계, 저유전 Photo-BCB(Process B) 클린룸 공정을 연구 중입니다.",
+        "2024.08 연구실 합류(전자소자 팀 TRM 열분석) 이후 2025.09부터 본격적으로 차세대 AI 광인터커넥트(CPO)용 광 인터포저(Optical Interposer · 2.5D EVC) 정렬 오차 둔감 테이퍼 설계와 저유전 Photo-BCB(Process B) 클린룸 공정을 연구 중입니다.",
       impacts: ["2.5D EVC 정렬오차 Robust 설계", "테이퍼 소자 길이 단축", "Photo-BCB (Dk 2.65) 공정 SOP"],
       tools: ["Lumerical FDTD · MODE", "Silicon Photonics", "2.5D EVC · CPO", "Photo-BCB Process B"],
       star: {
@@ -337,12 +337,12 @@ export const PROJECTS = [
       ],
     },
     en: {
-      tag: "M.S. Research · Ongoing",
-      badge: "Silicon Photonics · 2.5D",
-      title: "Silicon Photonics 2.5D EVC Optical Packaging & Photo-BCB Process",
-      period: "2026.03 – Present · M.S. Candidate, Hanyang University",
+      tag: "CPO · Optical Interposer · Ongoing",
+      badge: "Silicon Photonics · CPO",
+      title: "Silicon Photonics CPO Optical Interposer (2.5D EVC) & Photo-BCB Packaging",
+      period: "Sep 2025 – Present · Silicon Photonics Lab (Joined Aug 2024 · Continuous B.S.–M.S. Research)",
       summary:
-        "Designing alignment-tolerant, compact-taper 2.5D EVC optical interconnects for Silicon Photonics (CPO) using Lumerical FDTD/MODE alongside cleanroom low-Dk Photo-BCB (CYCLOTENE 4000 Process B) fabrication.",
+        "After joining the lab in Aug 2024 (Electronic Devices Team, TRM thermal analysis), transitioned in Sep 2025 to full-scale CPO Optical Interposer (2.5D EVC) research—designing alignment-tolerant, compact-taper couplers via Lumerical FDTD/MODE alongside cleanroom low-Dk Photo-BCB packaging.",
       impacts: ["Alignment-Tolerant 2.5D EVC", "Compact Taper Layout", "Low-Dk Photo-BCB SOP"],
       tools: ["Lumerical FDTD · MODE", "Silicon Photonics", "2.5D EVC · CPO", "Photo-BCB Process B"],
       star: {
