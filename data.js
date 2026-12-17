@@ -70,7 +70,7 @@ export const UI_TEXT = {
     navCredentials: "Credentials",
     navContact: "Contact",
     btnPrint: "🖨 Save PDF",
-    eyebrow: "M.S. Candidate in Nano-Optoelectronics, Hanyang Univ. · Semicon · Photonics · AVP",
+    eyebrow: "M.S. Candidate in Photonics and Nanoelectronics, Hanyang Univ. · Semicon · Photonics · AVP",
     nameLine: "Baehun Jo (조배훈)",
     headline: "Connecting Photonic & Semiconductor Device Design, Fabrication, and Metrology via Data",
     lead: "Graduate researcher focusing on Silicon Photonics integrated devices, 2.5D optical packaging (CPO), cleanroom semiconductor/display fabrication, and micro-scale metrology. I bridge hands-on unit processes with Python and JMP statistical analytics to resolve CD error, thermal distortion, and yield loss.",
@@ -110,7 +110,7 @@ export const UI_TEXT = {
     trainTitle: "🧪 Cleanroom & Technical Training",
     storyTitle: "🧭 Engineering Pivot & Execution",
     storyBody:
-      "Recognizing structural shifts in the engineering landscape, I pivoted toward high-growth semiconductor and display industries. To build deep domain rigor, I prepared for engineering transfer admission and was accepted to all 6 target universities, choosing Hanyang University ERICA (Nano-Optoelectronics, GPA 3.91/4.5, 3 Academic Excellence Honors) and advancing into M.S. research on Silicon Photonics & 2.5D Optical Packaging.",
+      "Recognizing structural shifts in the engineering landscape, I pivoted toward high-growth semiconductor and display industries. To build deep domain rigor, I prepared for engineering transfer admission and was accepted to all 6 target universities, choosing Hanyang University ERICA (Photonics and Nanoelectronics, GPA 3.91/4.5, 3 Academic Excellence Honors) and advancing into M.S. research on Silicon Photonics & 2.5D Optical Packaging.",
     cwTitle: "📚 Key Technical Coursework",
     cwHeaders: ["Term", "Course", "Type", "Key Technical Scope"],
     contactTitle: "Open to Semiconductor, Display, Photonics & Equipment Engineering Roles",
@@ -341,7 +341,7 @@ export const PROJECTS = [
       tag: "SiN on Glass PDK · CPO · Ongoing",
       badge: "gdsfactory · OASIS · 28 PRs",
       title: "SiN Photonics on Glass (CPO Optical Interposer) PDK, MPW Mask Automation & 2.5D EVC",
-      period: "Sep 2025 – Present · Silicon Photonics Lab (Joined Aug 2024 · Continuous B.S.–M.S. Research)",
+      period: "Sep 2025 – Present · AI Semiconductor Driving Laboratory (ASDL) (Joined Aug 2024 · Continuous B.S.–M.S. Research)",
       summary:
         "After joining the lab in Aug 2024 (Electronic Devices Team, TRM thermal analysis), transitioned in Sep 2025 to developing a code-driven SiN Photonics on Glass (Optical Interposer) Platform PDK (GC, EC, WG, Bend, MMI, 2.5D EVC), automated KANC MPW OASIS mask generation (28 merged PRs), and low-Dk Photo-BCB packaging.",
       impacts: ["SiN on Glass PDK (GC·EC·WG·MMI)", "kfactory fill_tiled · OASIS", "28 Merged PRs · Photo-BCB SOP"],
@@ -532,8 +532,8 @@ export const CREDENTIALS = {
   },
   en: {
     education: [
-      { period: "2026.03 – 2028.02", title: "Hanyang University · M.S. in Nano-Optoelectronics", desc: "SiN Photonics on Glass PDK · 2.5D CPO Optical Interposer · Spring 2026 Graduate TA (IMEC-linked IC-PBL)" },
-      { period: "2024.03 – 2026.02", title: "Hanyang University ERICA · B.S. in Nano-Optoelectronics", desc: "GPA 3.91 / 4.5 (Rank 8 / 18) · 3 Academic Excellence Honors" },
+      { period: "2026.03 – 2028.02", title: "Hanyang University · M.S. in Photonics and Nanoelectronics", desc: "AI Semiconductor Driving Laboratory (ASDL) · SiN Photonics on Glass PDK · 2.5D CPO Optical Interposer · Spring 2026 Graduate TA" },
+      { period: "2024.03 – 2026.02", title: "Hanyang University ERICA · B.S. in Photonics and Nanoelectronics", desc: "GPA 3.91 / 4.5 (Rank 8 / 18) · 3 Academic Excellence Honors" },
       { period: "2020.03 – 2024.02", title: "Konkuk University Glocal · Mechanical & Electronic Eng. (2 yrs)", desc: "GPA 4.24 / 4.5 (Rank 11 / 62) · Accepted to all 6 transfer target universities" },
     ],
     awards: [
