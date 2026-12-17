@@ -33,7 +33,7 @@ export const UI_TEXT = {
       { num: "67% ↓", label: "CD 패턴 오차 저감", sub: "GaN MESA PEB 100°C 적용 (2.1 → 0.7 μm)" },
       { num: "34.08 °C", label: "QD-LED TRM 정밀 계측", sub: "600nm+ 필터·470nm 최적화로 170.8°C 왜곡 제거" },
       { num: "30 Run · 8W", label: "Python 웨이퍼 수율 파이프라인", sub: "OLS R²=0.70 드리프트 · Wafer 8 이상치(0%) 탐지" },
-      { num: "수상 5회", label: "학업·캡스톤 실적 + JMP 3급", sub: "캡스톤 우수/장려상 · 학기우수/우등 · CDAJ-I" },
+      { num: "학회 3 · 수상 5", label: "국제/국내 학회 발표 + 수상 + JMP", sub: "ISMP 2026 · PC 2025/2026 · 캡스톤 수상 · CDAJ-I" },
     ],
     secProjectsKicker: "SELECTED ENGINEERING PROJECTS",
     secProjectsTitle: "대표 연구 · 공정 · PDK · 데이터 프로젝트 (6선)",
@@ -50,6 +50,7 @@ export const UI_TEXT = {
     secCredTitle: "학력 · 수상 · 자격 및 전문 교육",
     secCredDesc: "전공 적합성과 실무 공정 역량을 체계적으로 축적해 온 이력입니다.",
     eduTitle: "🎓 학력",
+    confTitle: "🎤 학회 발표 실적 (3편)",
     awardTitle: "🏆 수상 및 학업 성취",
     certTitle: "📜 자격 · 인증",
     trainTitle: "🧪 교내외 공정 실습 및 전문 교육",
@@ -88,7 +89,7 @@ export const UI_TEXT = {
       { num: "67% ↓", label: "CD Error Reduction", sub: "GaN MESA PEB 100°C optimization (2.1 → 0.7 μm)" },
       { num: "34.08 °C", label: "QD-LED TRM Accuracy", sub: "Eliminated 170.8°C EL artifact via 600nm+ filter & 470nm" },
       { num: "30 Runs · 8W", label: "Wafer Yield Pipeline", sub: "Python OLS R²=0.70 drift & Wafer 8 (0% yield) detection" },
-      { num: "5 Awards", label: "Capstone Honors + JMP", sub: "2 Capstone Awards · 3 Dean's Lists · JMP CDAJ-I" },
+      { num: "3 Conf · 5 Awards", label: "Publications, Honors + JMP", sub: "ISMP 2026 · PC 2025/2026 · Capstone Awards · CDAJ-I" },
     ],
     secProjectsKicker: "SELECTED ENGINEERING PROJECTS",
     secProjectsTitle: "Flagship Research, Fabrication & Analytics Projects",
@@ -105,6 +106,7 @@ export const UI_TEXT = {
     secCredTitle: "Education, Honors & Specialized Training",
     secCredDesc: "Academic progression and cleanroom training aligned with semiconductor & photonics engineering.",
     eduTitle: "🎓 Education",
+    confTitle: "🎤 Conference Presentations (3)",
     awardTitle: "🏆 Honors & Awards",
     certTitle: "📜 Certifications",
     trainTitle: "🧪 Cleanroom & Technical Training",
@@ -508,6 +510,23 @@ export const CREDENTIALS = {
       { period: "2025.06.11", title: "한양대 ERICA 첨단융합대학 캡스톤경진대회 장려상", desc: "페블스퀘어 기업연계 QD-LED 열반사(TRM) 분석 (2인 팀장)" },
       { period: "2024–2025", title: "한양대학교 학기우수 (2회) · 학기우등 (1회)", desc: "2024-2학기·2025-1학기 우수 / 2025-2학기 우등" },
     ],
+    conferences: [
+      {
+        period: "2026.12 · 여수",
+        title: "Photonics Conference 2026 (PC 2026 · Poster)",
+        desc: "Trident 구조를 이용한 SiN 칩 간 광결합의 횡방향 정렬 오차 내성 향상 (제1발표자)",
+      },
+      {
+        period: "2026.11 · 부산 (국제학회)",
+        title: "ISMP 2026 (24th Int'l Symp. on Microelectronics Packaging · Poster P1-17)",
+        desc: "High-Power Reliability Study of Adhesive-Bonded Chip-to-Fiber Interfaces for Co-Packaged Optics (제1발표자)",
+      },
+      {
+        period: "2025.12 · 평창",
+        title: "Photonics Conference 2025 (PC 2025 · Poster)",
+        desc: "고효율 광결합을 위한 SiN 도파로 및 접착제를 활용한 식각 파이버-칩 정렬 설계 (제1발표자)",
+      },
+    ],
     certs: [
       { period: "2025.07.29", title: "JMP활용전문가 (JMP데이터분석사) 3급 · CDAJ-I", desc: "가설검정 · 회귀 · ANOVA · SPC 제조 품질 데이터 분석" },
       { period: "2020 / 2022", title: "MOS Excel 2016 Expert · PowerPoint 2016 / 운전면허 1종대형", desc: "데이터 문서화 · 대형 운전병 복무 안전/점검 역량" },
@@ -540,6 +559,23 @@ export const CREDENTIALS = {
       { period: "2025.12.19", title: "Excellence Award · Display Bootcamp Capstone Competition", desc: "Hanyang Univ. ERICA Advanced Display Talent Bootcamp" },
       { period: "2025.06.11", title: "Encouragement Award · College of Advanced Convergence Capstone", desc: "Industry-linked QD-LED TRM thermal analysis (Team Lead)" },
       { period: "2024 – 2025", title: "Hanyang Univ. Academic Excellence Honors (3 Semesters)", desc: "Fall 2024 · Spring 2025 · Fall 2025" },
+    ],
+    conferences: [
+      {
+        period: "Dec 2026 · Yeosu, Korea",
+        title: "Photonics Conference 2026 (PC 2026 · Poster)",
+        desc: "Improving Lateral Alignment Tolerance in Chip-to-Chip SiN Optical Coupling Using a Trident Structure (First Presenter)",
+      },
+      {
+        period: "Nov 2026 · Busan, Korea (Int'l)",
+        title: "ISMP 2026 (24th Int'l Symposium on Microelectronics Packaging · Poster P1-17)",
+        desc: "High-Power Reliability Study of Adhesive-Bonded Chip-to-Fiber Interfaces for Co-Packaged Optics (First Presenter)",
+      },
+      {
+        period: "Dec 2025 · Pyeongchang, Korea",
+        title: "Photonics Conference 2025 (PC 2025 · Poster)",
+        desc: "Etched Fiber-to-Chip Alignment Design Using SiN Waveguides and Optical Adhesive for High-Efficiency Optical Coupling (First Presenter)",
+      },
     ],
     certs: [
       { period: "2025.07.29", title: "JMP Certified Data Analyst Level 3 · CDAJ-I", desc: "Hypothesis testing, regression, ANOVA, SPC manufacturing quality analytics" },

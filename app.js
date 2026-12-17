@@ -417,6 +417,20 @@ function renderApp() {
                 .join("")}
             </div>
 
+            <h3 style="margin:24px 0 0">${t.confTitle}</h3>
+            <div class="timeline">
+              ${cred.conferences
+                .map(
+                  (cf) => `
+                <div class="tl-item">
+                  <div class="tl-date">${cf.period}</div>
+                  <div class="tl-title">${cf.title}</div>
+                  <div class="tl-desc">${cf.desc}</div>
+                </div>`
+                )
+                .join("")}
+            </div>
+
             <h3 style="margin:24px 0 0">${t.awardTitle}</h3>
             <div class="timeline">
               ${cred.awards
